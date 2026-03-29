@@ -1,0 +1,124 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 80fdea96c2492500fb867257d0f92657, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: Assembly-CSharp::GameConfigSO
+  itemConfigs:
+  - itemType: 0
+    value: 10500
+    weight: 12.44
+    breaksOnImpact: 0
+    impactNoiseLevel: 0.8
+  - itemType: 1
+    value: 2900
+    weight: 24.88
+    breaksOnImpact: 0
+    impactNoiseLevel: 1
+  - itemType: 2
+    value: 5
+    weight: 0.5
+    breaksOnImpact: 1
+    impactNoiseLevel: 0.6
+  alertLevelConfigs:
+  - level: 0
+    settings:
+      SpeedMultiplier: 1
+      FieldOfView: 90
+      SearchDuration: 0
+      RotationSpeed: 10
+      DetectionRange: 10
+      CanReturnToPatrol: 1
+  - level: 1
+    settings:
+      SpeedMultiplier: 1.2
+      FieldOfView: 90
+      SearchDuration: 10
+      RotationSpeed: 30
+      DetectionRange: 12
+      CanReturnToPatrol: 1
+  - level: 2
+    settings:
+      SpeedMultiplier: 1.5
+      FieldOfView: 100
+      SearchDuration: 12
+      RotationSpeed: 40
+      DetectionRange: 14
+      CanReturnToPatrol: 1
+  - level: 3
+    settings:
+      SpeedMultiplier: 1.8
+      FieldOfView: 100
+      SearchDuration: 15
+      RotationSpeed: 50
+      DetectionRange: 16
+      CanReturnToPatrol: 1
+  - level: 4
+    settings:
+      SpeedMultiplier: 2
+      FieldOfView: 120
+      SearchDuration: 18
+      RotationSpeed: 50
+      DetectionRange: 20
+      CanReturnToPatrol: 0
+  noiseConfig:
+    emoteNoise: 1
+    idleNoise: 0
+    crouchNoise: 0.1
+    walkNoise: 0.4
+    runNoise: 0.7
+    jumpNoise: 0.8
+    landNoise: 0.9
+    maxRadius: 15
+    noiseDecayRate: 2
+    alertCooldown: 2
+  throwingConfig:
+    holdTimeToAim: 1
+    minThrowForce: 5
+    maxThrowForce: 20
+    powerOscillationSpeed: 2
+    trajectoryPoints: 30
+    trajectoryTimeStep: 0.1
+    impactNoiseMaxRadius: 25
+  playerMovement:
+    baseSpeed: 1.8
+    crouchMultiplier: 0.5
+    sprintMultiplier: 2.2
+    jumpForce: 5
+    pickUpRange: 8
+    pickUpRadius: 0.5
+    walkStepInterval: 0.5
+    sprintStepInterval: 0.3
+    crouchStepInterval: 0.845
+  guardAI:
+    baseSpeed: 1
+    baseDetectionRate: 0.5
+    detectionDecayRate: 0.3
+    maxDistanceMultiplier: 3
+    eyeHeight: 3
+    captureDistance: 1.5
+    footstepInterval: 1.8
+  cameraConfig:
+    offset: {x: 0, y: -0.5, z: -3}
+    smoothSpeed: 5
+    minVerticalAngle: -70
+    maxVerticalAngle: 70
+  audioVolumes:
+    walkFootstep: 1
+    sprintFootstep: 1.2
+    crouchFootstep: 0.5
+    landing: 1.5
+    shout: 1.5
+    dance: 1
+    pickup: 1
+    objectImpact: 1
+    glassBreak: 1.5
+    guardFootstep: 0.4
